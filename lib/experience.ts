@@ -78,6 +78,36 @@ export const EXPERIENCE: readonly Role[] = [
     ],
   },
   {
+    id: "zyppyit",
+    watermark: "ZYPPYIT",
+    kind: "professional",
+    company: "ZyppyIT",
+    role: "Frontend Developer",
+    mode: "Remote",
+    period: "Aug 2025 – Jan 2026",
+    months: 6,
+    summary:
+      "Frontend developer on a remote basis, building responsive web interfaces with React.js, Next.js and TypeScript.",
+    stats: [
+      { label: "Months", value: 6 },
+      { label: "Type", value: "Full-time" },
+    ],
+    items: [
+      {
+        id: "interfaces",
+        title: "Responsive web interfaces",
+        body: "Developed responsive web interfaces using React.js, Next.js and TypeScript.",
+        tags: ["React.js", "Next.js", "TypeScript"],
+      },
+      {
+        id: "collaboration",
+        title: "Version control and team collaboration",
+        body: "Used Git and GitHub for version control and team collaboration.",
+        tags: ["Git", "GitHub", "Collaboration"],
+      },
+    ],
+  },
+  {
     id: "technohacks",
     watermark: "TECHNOHACKS",
     kind: "internship",

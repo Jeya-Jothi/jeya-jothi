@@ -21,7 +21,8 @@ const THEMES = {
     nav: "border-white/10 bg-ink text-white",
     focus: "focus-visible:outline-white",
     role: "text-white/60",
-    link: "text-white/70 hover:text-sceptre-950",
+    link: "text-white/70",
+    linkOn: "text-sceptre-950",
     pill: "bg-white",
     cta: "bg-white text-ink hover:bg-sceptre-100",
     toggle: "bg-white/10 text-white hover:bg-white/15",
@@ -36,7 +37,8 @@ const THEMES = {
     nav: "border-sceptre-100 bg-white/70 text-ink shadow-[0_16px_48px_-20px_rgb(132_0_22/0.35)]",
     focus: "focus-visible:outline-sceptre-600",
     role: "text-sceptre-700",
-    link: "text-ink/70 hover:text-white",
+    link: "text-ink/70",
+    linkOn: "text-white",
     pill: "bg-sceptre-600",
     cta: "bg-sceptre-600 text-white hover:bg-sceptre-700",
     toggle: "bg-sceptre-50 text-sceptre-700 hover:bg-sceptre-100",
@@ -224,10 +226,13 @@ export default function Header() {
               <li key={link.href}>
                 <a
                   href={link.href}
+                  onClick={() => setHovered(null)}
                   onMouseEnter={() => setHovered(link.label)}
                   onFocus={() => setHovered(link.label)}
                   onBlur={() => setHovered(null)}
-                  className={`relative isolate block rounded-full px-4 py-2 text-sm font-semibold transition-colors ${t.link} ${t.focus}`}
+                  className={`relative isolate block rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
+                    hovered === link.label ? t.linkOn : t.link
+                  } ${t.focus}`}
                 >
                   {hovered === link.label && (
                     <motion.span

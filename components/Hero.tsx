@@ -8,6 +8,7 @@ import {
   useTransform,
 } from "motion/react";
 import { useRevealProgress } from "@/components/HeroReveal";
+import LiquidText from "./ui/LiquidText";
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
@@ -307,12 +308,16 @@ export default function Hero() {
             <motion.div aria-hidden="true">
               {/* Desktop and tablet: one line */}
               <div className="hidden md:block">
-                <FitLine text="JEYA JOTHI" delay={0.35} fallback="16vw" />
+                <LiquidText>
+                  <FitLine text="JEYA JOTHI" delay={0.35} fallback="16vw" />
+                </LiquidText>
               </div>
               {/* Mobile: stacked so it stays huge */}
               <div className="md:hidden">
-                <FitLine text="JEYA" delay={0.35} fallback="28vw" />
-                <FitLine text="JOTHI" delay={0.6} fallback="24vw" />
+                <LiquidText>
+                  <FitLine text="JEYA" delay={0.35} fallback="28vw" />
+                  <FitLine text="JOTHI" delay={0.6} fallback="24vw" />
+                </LiquidText>
               </div>
             </motion.div>
             {/* 3. Role, right end */}

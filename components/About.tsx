@@ -50,7 +50,7 @@ export default function About() {
             <span className="absolute inline-flex size-full animate-ping rounded-full bg-sceptre-400 opacity-60" />
             <span className="relative inline-flex size-2 rounded-full bg-sceptre-400" />
           </span>
-          Surviving the AI revolution
+          Growing with the AI revolution
           <span aria-hidden="true" className="animate-pulse">
             _
           </span>

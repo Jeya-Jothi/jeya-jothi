@@ -23,10 +23,10 @@ I enjoy turning ideas into clean, interactive web experiences. I care about how 
 
 I started with electronics engineering and somehow ended up spending most of my time making things work in a browser. No regrets!
 
-- • Working with React and Next.js.
-- • Interested in UI design, interactions and visual details.
-- • Enjoy building things from scratch and figuring out how they work.
-- • Always learning something new.
+- Working with React and Next.js.
+- Interested in UI design, interactions and visual details.
+- Enjoy building things from scratch and figuring out how they work.
+- Always learning something new.
 
 ### My tech stack
 

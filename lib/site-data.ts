@@ -8,7 +8,7 @@ export const SITE = {
   // Set NEXT_PUBLIC_SITE_URL in Vercel once you have your final domain
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://jeya-jothi.vercel.app",
   description:
-    "Jeya Jothi S is a frontend developer from Tamil Nadu, India, building fast, responsive and accessible web interfaces with React, Next.js, TypeScript and Tailwind CSS.",
+    "Jeya Jothi S is a Frontend Developer from Tamil Nadu, India, with 15 months of professional experience building responsive websites, dashboards and web applications using React.js, Next.js, TypeScript and Tailwind CSS.",
   // Put your PDF in /public with exactly this file name
   resume: "/Jeya_Jothi_Resume.pdf",
 } as const;
@@ -31,23 +31,23 @@ export const SOCIAL_LINKS = [
   { label: "Email", href: `mailto:${SITE.email}` },
 ] as const;
 
-/* Skills section content (taken from the resume) */
+/* Skills section content */
 export const SKILL_GROUPS = [
   {
     id: "frontend",
     title: "Frontend Development",
-    blurb: "Interfaces built to be fast, responsive and accessible.",
+    blurb: "Building responsive web applications and reusable interfaces.",
     skills: [
       "Next.js",
       "React.js",
-      "Redux",
-      "RTK Query",
       "TypeScript",
       "JavaScript (ES6+)",
       "HTML5",
       "CSS3",
       "Tailwind CSS",
       "Bootstrap",
+      "Redux",
+      "RTK Query",
       "shadcn/ui",
       "Radix UI",
       "Motion",
@@ -57,11 +57,24 @@ export const SKILL_GROUPS = [
     ],
   },
   {
+    id: "state",
+    title: "State Management & Data Fetching",
+    blurb: "Managing application state and synchronising server data.",
+    skills: [
+      "Zustand",
+      "TanStack Query",
+      "Redux",
+      "RTK Query",
+      "REST API Integration",
+    ],
+  },
+  {
     id: "design",
     title: "UI/UX Design",
-    blurb: "From Figma to polished, consistent layouts.",
+    blurb: "Turning design ideas into polished and consistent interfaces.",
     skills: [
       "Figma",
+      "Canva",
       "UI Design",
       "Responsive Design",
       "Layout Design",
@@ -74,28 +87,29 @@ export const SKILL_GROUPS = [
   {
     id: "ai",
     title: "AI-Assisted Tools",
-    blurb: "Workflows that speed up design and development.",
+    blurb: "Using AI tools to support design and development workflows.",
     skills: ["Stitch AI", "ChatGPT", "Claude", "GitHub Copilot", "Kimi"],
   },
   {
     id: "tools",
     title: "Development Tools",
-    blurb: "Everyday tooling for shipping and testing.",
-    skills: [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "Postman",
-      "REST API Integration",
-      "FastAPI",
-    ],
+    blurb: "Everyday tools for development, collaboration and deployment.",
+    skills: ["Git", "GitHub", "VS Code", "Postman", "Vercel", "pnpm", "Canva"],
   },
   {
     id: "backend",
-    title: "Backend",
-    blurb: "Server-side basics to work with real APIs.",
-    note: "Working knowledge",
-    skills: ["Node.js", "Express.js", "Python"],
+    title: "Backend & Database",
+    blurb: "Working with APIs, authentication and database technologies.",
+    note: "Python: Working knowledge",
+    skills: [
+      "Supabase",
+      "Supabase Auth",
+      "SQL",
+      "Node.js",
+      "Express.js",
+      "FastAPI",
+      "Python",
+    ],
   },
 ] as const;
 
@@ -128,8 +142,15 @@ export const PROJECTS: readonly Project[] = [
     kind: "production",
     context: "Growify India · Full website",
     summary:
-      "Independently designed and developed the complete website, from UI design to implementation. Responsive layouts with a focus on professional branding and user experience.",
-    tags: ["UI design to code", "Branding", "Responsive"],
+      "Independently designed and developed the complete website, from UI design and layout planning to frontend implementation. Built responsive pages with consistent branding, clear visual hierarchy and a focus on user experience.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "UI Design",
+      "Branding",
+      "Responsive Design",
+    ],
     live: "https://growify-business-consultancy.vercel.app",
     status: "live",
     size: "lg",
@@ -141,8 +162,14 @@ export const PROJECTS: readonly Project[] = [
     kind: "production",
     context: "Company website",
     summary:
-      "Designed and developed website sections and responsive frontend interfaces, with a focus on visual consistency and modern web presentation.",
-    tags: ["Website sections", "Responsive"],
+      "Designed and developed website sections and responsive frontend interfaces, maintaining consistent visual styling, content hierarchy and layouts across screen sizes.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Responsive Design",
+      "Frontend Development",
+    ],
     live: "https://growifyindia.com",
     status: "live",
     size: "sm",
@@ -154,8 +181,17 @@ export const PROJECTS: readonly Project[] = [
     kind: "production",
     context: "School management platform",
     summary:
-      "Designed and developed the platform's landing-page interface, communicating product features through clear layouts and responsive UI.",
-    tags: ["SaaS", "Landing page", "Responsive"],
+      "Contributed to a school management platform with responsive product and dashboard interfaces supporting Admin, Teacher, Student and Parent workflows. Used Zustand for shared application state and TanStack Query for server data, with lazy loading and code splitting.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Zustand",
+      "TanStack Query",
+      "shadcn/ui",
+      "SaaS Dashboard",
+      "Performance Optimization",
+    ],
     live: "https://academiaflow.growifyindia.com",
     status: "live",
     size: "md",
@@ -167,8 +203,14 @@ export const PROJECTS: readonly Project[] = [
     kind: "production",
     context: "Business website",
     summary:
-      "Designed and developed the landing-page interface, focused on responsive presentation and clear content structure.",
-    tags: ["Business site", "Landing page", "Responsive"],
+      "Designed and developed a responsive business landing page with structured service sections, clear content hierarchy and consistent presentation across screen sizes.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Business Website",
+      "Responsive Design",
+    ],
     live: "https://vfixerchemical.com",
     status: "live",
     size: "md",
@@ -180,8 +222,15 @@ export const PROJECTS: readonly Project[] = [
     kind: "production",
     context: "HR management platform",
     summary:
-      "A SaaS HR management product I worked on as part of my frontend work at Growify India, designing and building its web interfaces.",
-    tags: ["SaaS", "HR platform"],
+      "Worked on an HR management product by designing its landing page, contributing to dashboard interfaces and implementing additional frontend features. Also worked on API development and integration.",
+    tags: [
+      "SaaS",
+      "HR Platform",
+      "Dashboard UI",
+      "Frontend Development",
+      "API Development",
+      "API Integration",
+    ],
     status: "private",
     size: "md",
     image: "/projects/hrm-growify.webp",
@@ -192,23 +241,50 @@ export const PROJECTS: readonly Project[] = [
     kind: "production",
     context: "Growify India · Portfolio",
     summary:
-      "Designed and developed the founder's portfolio, focusing on responsive UI and visual consistency.",
-    tags: ["Portfolio", "Responsive UI"],
+      "Designed and developed the founder's portfolio, translating visual direction into a polished website with responsive layouts, consistent styling and a clear presentation of professional information.",
+    tags: ["Portfolio Website", "Responsive UI", "Frontend Development"],
     live: "https://www.harfoolgurjar.dev",
-    status: "private",
+    status: "live",
     size: "md",
     image: "/projects/founders-portfolio.png",
   },
 
-  /* ---- Personal ---- */
+  /* ---- Personal projects ---- */
+  {
+    slug: "bricks-dashboard",
+    title: "Bricks Dashboard",
+    kind: "personal",
+    context: "Role-based dashboard application",
+    summary:
+      "Built a dashboard application with Supabase authentication for sign-up, login and logout. Stored Admin and Employee roles in the database and implemented role-based dashboards that display the appropriate interface for each authenticated user.",
+    tags: [
+      "Next.js",
+      "Tailwind CSS",
+      "Supabase",
+      "Supabase Auth",
+      "SQL",
+      "Role-Based Access",
+      "Vercel",
+    ],
+    live: "https://sms-bricks.vercel.app",
+    status: "live",
+    size: "md",
+    image: "/projects/bricks-dashboard.png",
+  },
   {
     slug: "play-nft",
     title: "Play NFT",
     kind: "personal",
     context: "NFT marketplace UI",
     summary:
-      "A modern, responsive web app for exploring digital artworks and NFT collections, built around clean UI and smooth interactions.",
-    tags: ["JavaScript", "Responsive", "UI"],
+      "Independently developed a responsive NFT marketplace interface using React.js and Tailwind CSS. Built the UI component by component through hands-on coding, focusing on reusable components, structured layouts and responsive styling.",
+    tags: [
+      "React.js",
+      "Tailwind CSS",
+      "Component-Based Development",
+      "Responsive Design",
+      "NFT Marketplace",
+    ],
     live: "https://play-nft-e07i.onrender.com",
     repo: "https://github.com/Jeya-Jothi/Play-NFT",
     status: "live",
@@ -216,25 +292,20 @@ export const PROJECTS: readonly Project[] = [
     image: "/projects/play-nft.png",
   },
   {
-    slug: "bricks-dashboard",
-    title: "Bricks Dashboard",
-    kind: "personal",
-    context: "Personal project",
-    summary: "A personal dashboard interface project, deployed on Vercel.",
-    tags: ["Dashboard", "UI"],
-    live: "https://sms-bricks.vercel.app",
-    status: "live",
-    size: "md",
-    image: "/projects/bricks-dashboard.png",
-  },
-  {
     slug: "eostre-hospitality",
     title: "Eostre Hospitality",
     kind: "personal",
     context: "Redesign concept",
     summary:
-      "A home page redesign for a boutique hotel group, with side by side hotel comparison, a WhatsApp trip form, a time-of-day hero and scroll animations.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
+      "A homepage redesign concept for a boutique hotel group, featuring side-by-side hotel comparisons, a WhatsApp trip inquiry form, a time-of-day hero section and scroll-based animations.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Motion",
+      "UI/UX Design",
+      "Responsive Design",
+    ],
     live: "https://eostrehospitality-iota.vercel.app",
     repo: "https://github.com/Jeya-Jothi/eostrehospitality",
     status: "live",

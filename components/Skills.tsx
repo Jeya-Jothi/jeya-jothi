@@ -9,9 +9,10 @@ const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 type Group = (typeof SKILL_GROUPS)[number];
 type Tone = "red" | "tint" | "white";
 
-/* Bento layout: 4 + 2 on the first row, 2 + 2 + 2 on the second (desktop) */
+/* Bento layout */
 const LAYOUT: Record<Group["id"], string> = {
   frontend: "sm:col-span-2 lg:col-span-4",
+  state: "lg:col-span-2",
   design: "lg:col-span-2",
   ai: "lg:col-span-2",
   tools: "lg:col-span-2",
@@ -20,6 +21,7 @@ const LAYOUT: Record<Group["id"], string> = {
 
 const TONE_OF: Record<Group["id"], Tone> = {
   frontend: "red",
+  state: "tint",
   design: "tint",
   ai: "white",
   tools: "white",

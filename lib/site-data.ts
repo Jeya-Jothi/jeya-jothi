@@ -194,6 +194,7 @@ export const PROJECTS: readonly Project[] = [
     summary:
       "Designed and developed the founder's portfolio, focusing on responsive UI and visual consistency.",
     tags: ["Portfolio", "Responsive UI"],
+    live: "https://www.harfoolgurjar.dev",
     status: "private",
     size: "md",
     image: "/projects/founders-portfolio.png",
@@ -225,5 +226,19 @@ export const PROJECTS: readonly Project[] = [
     status: "live",
     size: "md",
     image: "/projects/bricks-dashboard.png",
+  },
+  {
+    slug: "eostre-hospitality",
+    title: "Eostre Hospitality",
+    kind: "personal",
+    context: "Redesign concept",
+    summary:
+      "A home page redesign for a boutique hotel group, with side by side hotel comparison, a WhatsApp trip form, a time-of-day hero and scroll animations.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
+    live: "https://eostrehospitality-iota.vercel.app",
+    repo: "https://github.com/Jeya-Jothi/eostrehospitality",
+    status: "live",
+    size: "md",
+    image: "/projects/eostre-hospitality.png",
   },
 ];
